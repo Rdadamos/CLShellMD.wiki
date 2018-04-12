@@ -1,17 +1,17 @@
-#Cenário
+# Cenário
 Título | Acessar biblioteca 
-Objetivo | Encontrar músicas, álbuns, [artista](Léxicos/Artista.md)s, playlists, podcasts, vídeos, perfis e estações de rádio que o [usuário](Léxicos/Usuário.md) tiver salvo 
-Contexto | Conectado à [internet](Léxicos/Internet.md)<br>Logado na conta 
-Atores | [Usuário](Léxicos/Usuário.md) 
-Recursos | [Internet](Léxicos/Internet.md)<br>Celular<br>Aplicativo instalado 
-Episódios | [Acessar opções de busca](Cenários/Acessar-opções-de-busca.md) 
+Objetivo | Encontrar músicas, álbuns, [artista](Lexicos/Artista.md)s, playlists, podcasts, vídeos, perfis e estações de rádio que o [usuário](Lexicos/Usuário.md) tiver salvo 
+Contexto | Conectado à [internet](Lexicos/Internet.md)<br>Logado na conta 
+Atores | [Usuário](Lexicos/Usuário.md) 
+Recursos | [Internet](Lexicos/Internet.md)<br>Celular<br>Aplicativo instalado 
+Episódios | [Acessar opções de busca](Cenarios/Acessar-opções-de-busca.md) 
 -----
-##Cenários
-[Acessar biblioteca](Cenários/Acessar-biblioteca.md)
-[Acessar opções de busca](Cenários/Acessar-opções-de-busca.md)
+## Cenarios
+[Acessar biblioteca](Cenarios/Acessar-biblioteca.md)
+[Acessar opções de busca](Cenarios/Acessar-opções-de-busca.md)
 -----
-##Léxicos
-[Agenda de shows](Léxicos/Agenda-de-shows.md)
-[Artista](Léxicos/Artista.md)
-[Internet](Léxicos/Internet.md)
-[Usuário](Léxicos/Usuário.md)
+## Lexicos
+[Agenda de shows](Lexicos/Agenda-de-shows.md)
+[Artista](Lexicos/Artista.md)
+[Internet](Lexicos/Internet.md)
+[Usuário](Lexicos/Usuário.md)
