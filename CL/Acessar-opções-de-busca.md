@@ -6,7 +6,7 @@
 **Contexto** | Conectado à [internet](Internet)<br>logado na conta 
 **Atores** | [Usuário](Usuário)<br>[Artista](Artista) 
 **Recursos** | [Internet](Internet)<br>Aplicativo instalado no celular 
-**Episódios** | [Acessar biblioteca](Acessar-biblioteca) e ver Calendario de shows 
+**Episódios** | [Acessar biblioteca](Acessar-biblioteca) e ver [Calendario de shows](Agenda-de-shows) 
 
 -----
 ## Cenários

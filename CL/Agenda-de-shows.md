@@ -5,7 +5,7 @@
 **Noção** | Uma programação dos shows que o [artista](Artista) irá realizar 
 **Classificação** | Objeto 
 **Impacto(s)** | O [artista](Artista) posta a agenda de shows para os [usuário](Usuário)s 
-**Sinônimo(s)** | Calendario de shows 
+**Sinônimo(s)** | Calendario de shows<br> 
 
 -----
 ## Léxicos
