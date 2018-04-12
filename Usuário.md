@@ -1,6 +1,7 @@
 # Léxico
 
 **Nome** | Usuário 
+--- | --- 
 **Noção** | pessoa que usa o aplicativo 
 **Classificação** | Sujeito 
 **Impacto(s)** | Gera renda<br> Mantém [músico](Artista.md) 

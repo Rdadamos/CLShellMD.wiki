@@ -1,6 +1,7 @@
 # Cenário
 
 **Título** | Acessar opções de busca 
+--- | --- 
 **Objetivo** | Ter acesso as diferentes formas de buscar conteúdo no aplicativo 
 **Contexto** | Conectado à [internet](Internet.md)<br>logado na conta 
 **Atores** | [Usuário](Usuário.md)<br>[Artista](Artista.md) 

@@ -1,6 +1,7 @@
 # Léxico
 
 **Nome** | Internet 
+--- | --- 
 **Noção** | Rede mundial de computadores 
 **Classificação** | Objeto 
 **Impacto(s)** | Informações<br> [Acessar biblioteca](Acessar-biblioteca.md) 
