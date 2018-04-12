@@ -1,12 +1,7 @@
 # Cenário
 
-
-|---|---|---|
-| e | e | e |
-| q | w | e | 
-
-|--- | --- |
-| **Título** | Acessar biblioteca |
+**Título** | Acessar biblioteca
+---|---
 **Objetivo** | Encontrar músicas, álbuns, [artista](Artista.md)s, playlists, podcasts, vídeos, perfis e estações de rádio que o [usuário](Usuário.md) tiver salvo 
 **Contexto** | Conectado à [internet](Internet.md)<br>Logado na conta 
 **Atores** | [Usuário](Usuário.md) 
