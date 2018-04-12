@@ -6,7 +6,7 @@
 **Contexto** | Conectado à [internet](Internet.md)<br>Logado na conta 
 **Atores** | [Usuário](Usuário.md) 
 **Recursos** | [Internet](Internet.md)<br>Celular<br>Aplicativo instalado 
-**Episódios** | [Acessar opções de busca](Acessar-opções-de-busca.md) 
+**Episódios** | [Acessar opções de busca](Acessar-opções-de-busca.md) 
 
 -----
 ## Cenarios

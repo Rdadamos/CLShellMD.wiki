@@ -5,7 +5,7 @@
 **Noção** | pessoa que usa o aplicativo 
 **Classificação** | Sujeito 
 **Impacto(s)** | Gera renda<br> Mantém [músico](Artista.md) 
-**Sinônimo(s)** | Cliente 
+**Sinônimo(s)** | Cliente 
 
 -----
 ## Lexicos
