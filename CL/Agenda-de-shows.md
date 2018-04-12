@@ -2,18 +2,18 @@
 
 **Nome** | Agenda de shows 
 --- | --- 
-**Noção** | Uma programação dos shows que o [artista](CL/Artista) irá realizar 
+**Noção** | Uma programação dos shows que o [artista](Artista) irá realizar 
 **Classificação** | Objeto 
-**Impacto(s)** | O [artista](CL/Artista) posta a agenda de shows para os [usuário](CL/Usuário)s 
+**Impacto(s)** | O [artista](Artista) posta a agenda de shows para os [usuário](Usuário)s 
 **Sinônimo(s)** | Calendario de shows 
 
 -----
 ## Lexicos
-* [Agenda de shows](CL/Agenda-de-shows)
-* [Artista](CL/Artista)
-* [Internet](CL/Internet)
-* [Usuário](CL/Usuário)
+* [Agenda de shows](Agenda-de-shows)
+* [Artista](Artista)
+* [Internet](Internet)
+* [Usuário](Usuário)
 -----
 ## Cenarios
-* [Acessar biblioteca](CL/Acessar-biblioteca)
-* [Acessar opções de busca](CL/Acessar-opções-de-busca)
+* [Acessar biblioteca](Acessar-biblioteca)
+* [Acessar opções de busca](Acessar-opções-de-busca)

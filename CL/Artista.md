@@ -2,18 +2,18 @@
 
 **Nome** | Artista 
 --- | --- 
-**Noção** | [Usuário](CL/Usuário) que deseja lançar álbum e [agenda de shows](CL/Agenda-de-shows) 
+**Noção** | [Usuário](Usuário) que deseja lançar álbum e [agenda de shows](Agenda-de-shows) 
 **Classificação** | Sujeito 
 **Impacto(s)** | Spotify oferece mais funcionalidades 
 **Sinônimo(s)** | Músico<br>Cantor 
 
 -----
 ## Lexicos
-* [Agenda de shows](CL/Agenda-de-shows)
-* [Artista](CL/Artista)
-* [Internet](CL/Internet)
-* [Usuário](CL/Usuário)
+* [Agenda de shows](Agenda-de-shows)
+* [Artista](Artista)
+* [Internet](Internet)
+* [Usuário](Usuário)
 -----
 ## Cenarios
-* [Acessar biblioteca](CL/Acessar-biblioteca)
-* [Acessar opções de busca](CL/Acessar-opções-de-busca)
+* [Acessar biblioteca](Acessar-biblioteca)
+* [Acessar opções de busca](Acessar-opções-de-busca)
