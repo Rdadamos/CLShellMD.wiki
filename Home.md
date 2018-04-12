@@ -1,11 +1,11 @@
 # Cenarios e Lexicos
 -----
 ## Cenarios
-* [Acessar biblioteca](Acessar-biblioteca.md)
-* [Acessar opções de busca](Acessar-opções-de-busca.md)
+* [Acessar biblioteca](CL/Acessar-biblioteca)
+* [Acessar opções de busca](CL/Acessar-opções-de-busca)
 -----
 ## Lexicos
-* [Agenda de shows](Agenda-de-shows.md)
-* [Artista](Artista.md)
-* [Internet](Internet.md)
-* [Usuário](Usuário.md)
+* [Agenda de shows](CL/Agenda-de-shows)
+* [Artista](CL/Artista)
+* [Internet](CL/Internet)
+* [Usuário](CL/Usuário)
