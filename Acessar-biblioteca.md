@@ -1,5 +1,13 @@
 # Cenário
 
+| q | w | e |   |   |
+|---|---|---|---|---|
+| e | e | e |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
+
 |--- | --- |
 | **Título** | Acessar biblioteca |
 **Objetivo** | Encontrar músicas, álbuns, [artista](Artista.md)s, playlists, podcasts, vídeos, perfis e estações de rádio que o [usuário](Usuário.md) tiver salvo 
