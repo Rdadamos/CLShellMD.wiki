@@ -1,10 +1,10 @@
 # Cenários e Léxicos
 -----
-##Cenários
+## Cenários
 [Acessar biblioteca](Cenários/Acessar-biblioteca.md)
 [Acessar opções de busca](Cenários/Acessar-opções-de-busca.md)
 -----
-##Léxicos
+## Léxicos
 [Agenda de shows](Léxicos/Agenda-de-shows.md)
 [Artista](Léxicos/Artista.md)
 [Internet](Léxicos/Internet.md)
