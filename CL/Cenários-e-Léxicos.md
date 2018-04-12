@@ -1,5 +1,3 @@
-# Cenários e Léxicos
------
 ## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)
 * [Acessar opções de busca](Acessar-opções-de-busca)
