@@ -2,10 +2,10 @@
 -----
 ## Cenarios
 [Acessar biblioteca](Acessar-biblioteca.md)
-[Acessar opções de busca](Cenarios/Acessar-opções-de-busca.md)
+[Acessar opções de busca](Acessar-opções-de-busca.md)
 -----
 ## Lexicos
-[Agenda de shows](Lexicos/Agenda-de-shows.md)
-[Artista](Lexicos/Artista.md)
-[Internet](Lexicos/Internet.md)
-[Usuário](Lexicos/Usuário.md)
+[Agenda de shows](Agenda-de-shows.md)
+[Artista](Artista.md)
+[Internet](Internet.md)
+[Usuário](Usuário.md)
