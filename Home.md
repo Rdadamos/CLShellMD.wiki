@@ -1,1 +1,11 @@
-Welcome to the CLShellMD wiki!
+#Cenários e Léxicos
+-----
+##Cenários
+[Acessar biblioteca](Cenários/Acessar-biblioteca.md)
+[Acessar opções de busca](Cenários/Acessar-opções-de-busca.md)
+-----
+##Léxicos
+[Agenda de shows](Léxicos/Agenda-de-shows.md)
+[Artista](Léxicos/Artista.md)
+[Internet](Léxicos/Internet.md)
+[Usuário](Léxicos/Usuário.md)
