@@ -1,9 +1,11 @@
 # Léxico
-Nome | Internet 
-Noção | Rede mundial de computadores 
-Classificação | Objeto 
-Impacto(s) | Informações<br> [Acessar biblioteca](Acessar-biblioteca.md) 
-Sinônimo(s) | Rede mundial 
+
+**Nome** | Internet 
+**Noção** | Rede mundial de computadores 
+**Classificação** | Objeto 
+**Impacto(s)** | Informações<br> [Acessar biblioteca](Acessar-biblioteca.md) 
+**Sinônimo(s)** | Rede mundial 
+
 -----
 ## Lexicos
 [Agenda de shows](Agenda-de-shows.md)

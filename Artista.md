@@ -1,9 +1,11 @@
 # Léxico
-Nome | Artista 
-Noção | [Usuário](Usuário.md) que deseja lançar álbum e [agenda de shows](Agenda-de-shows.md) 
-Classificação | Sujeito 
-Impacto(s) | Spotify oferece mais funcionalidades 
-Sinônimo(s) | Músico<br>Cantor 
+
+**Nome** | Artista 
+**Noção** | [Usuário](Usuário.md) que deseja lançar álbum e [agenda de shows](Agenda-de-shows.md) 
+**Classificação** | Sujeito 
+**Impacto(s)** | Spotify oferece mais funcionalidades 
+**Sinônimo(s)** | Músico<br>Cantor 
+
 -----
 ## Lexicos
 [Agenda de shows](Agenda-de-shows.md)
