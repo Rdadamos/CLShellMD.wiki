@@ -1,7 +1,7 @@
 # Cenarios e Lexicos
 -----
 ## Cenarios
-[Acessar biblioteca](Cenarios/Acessar-biblioteca.md)
+[Acessar biblioteca](Acessar-biblioteca.md)
 [Acessar opções de busca](Cenarios/Acessar-opções-de-busca.md)
 -----
 ## Lexicos
