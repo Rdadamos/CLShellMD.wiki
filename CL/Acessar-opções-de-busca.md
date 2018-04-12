@@ -9,11 +9,11 @@
 **Episódios** | [Acessar biblioteca](Acessar-biblioteca) e ver Calendario de shows 
 
 -----
-## Cenarios
+## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)
 * [Acessar opções de busca](Acessar-opções-de-busca)
 -----
-## Lexicos
+## Léxicos
 * [Agenda de shows](Agenda-de-shows)
 * [Artista](Artista)
 * [Internet](Internet)

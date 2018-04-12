@@ -8,12 +8,12 @@
 **Sinônimo(s)** | Rede mundial 
 
 -----
-## Lexicos
+## Léxicos
 * [Agenda de shows](Agenda-de-shows)
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
 -----
-## Cenarios
+## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)
 * [Acessar opções de busca](Acessar-opções-de-busca)
