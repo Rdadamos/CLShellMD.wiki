@@ -7,3 +7,4 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)

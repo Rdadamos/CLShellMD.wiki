@@ -2,9 +2,9 @@
 
 **Nome** | Agenda de shows 
 --- | --- 
-**Noção** | Uma programação dos shows que o [artista](Artista) irá realizar 
+**Noção** | Uma programação dos shows que o artista irá realizar 
 **Classificação** | Objeto 
-**Impacto(s)** | O [artista](Artista) posta a agenda de shows para os [usuário](Usuário)s 
+**Impacto(s)** | O artista posta a agenda de shows para os usuários 
 **Sinônimo(s)** | Calendario de shows<br> 
 
 -----
@@ -13,6 +13,7 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)
 -----
 ## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)

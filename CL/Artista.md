@@ -2,10 +2,10 @@
 
 **Nome** | Artista 
 --- | --- 
-**Noção** | [Usuário](Usuário) que deseja lançar álbum e [agenda de shows](Agenda-de-shows) 
+**Noção** | [Usuário](Usuário) que deseja lançar álbum e agenda de shows 
 **Classificação** | Sujeito 
 **Impacto(s)** | Spotify oferece mais funcionalidades 
-**Sinônimo(s)** | Músico<br>Cantor 
+**Sinônimo(s)** | Músico<br>músico<br>Cantor<br> 
 
 -----
 ## Léxicos
@@ -13,6 +13,7 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)
 -----
 ## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)

@@ -5,7 +5,7 @@
 **Noção** | pessoa que usa o aplicativo 
 **Classificação** | Sujeito 
 **Impacto(s)** | Gera renda<br> Mantém [músico](Artista) 
-**Sinônimo(s)** | Cliente 
+**Sinônimo(s)** | Cliente<br> 
 
 -----
 ## Léxicos
@@ -13,6 +13,7 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)
 -----
 ## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)

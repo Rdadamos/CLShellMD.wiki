@@ -2,8 +2,8 @@
 
 **Título** | Acessar biblioteca 
 --- | --- 
-**Objetivo** | Encontrar músicas, álbuns, [artista](Artista)s, playlists, podcasts, vídeos, perfis e estações de rádio que o [usuário](Usuário) tiver salvo 
-**Contexto** | Conectado à [internet](Internet)<br>Logado na conta 
+**Objetivo** | Encontrar músicas, álbuns, artistas, playlists, podcasts, vídeos, perfis e estações de rádio que o usuário tiver salvo 
+**Contexto** | Conectado à internet<br>Logado na conta 
 **Atores** | [Usuário](Usuário) 
 **Recursos** | [Internet](Internet)<br>Celular<br>Aplicativo instalado 
 **Episódios** | [Acessar opções de busca](Acessar-opções-de-busca) 
@@ -18,3 +18,4 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)

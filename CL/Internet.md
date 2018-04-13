@@ -5,7 +5,7 @@
 **Noção** | Rede mundial de computadores 
 **Classificação** | Objeto 
 **Impacto(s)** | Informações<br> [Acessar biblioteca](Acessar-biblioteca) 
-**Sinônimo(s)** | Rede mundial 
+**Sinônimo(s)** | Rede mundial<br> 
 
 -----
 ## Léxicos
@@ -13,6 +13,7 @@
 * [Artista](Artista)
 * [Internet](Internet)
 * [Usuário](Usuário)
+* [Acessar](Acessar)
 -----
 ## Cenários
 * [Acessar biblioteca](Acessar-biblioteca)
